@@ -1,0 +1,12 @@
+# Virtual environments
+myenvpy/
+
+# Python cache
+__pycache__/
+
+# Environment variables
+.env
+
+# Node modules (if applicable)
+node_modules/
+
